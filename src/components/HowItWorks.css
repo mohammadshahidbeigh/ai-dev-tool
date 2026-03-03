@@ -1,0 +1,80 @@
+.how-it-works__header {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.how-it-works__timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.how-it-works__step {
+    display: flex;
+    gap: 24px;
+}
+
+.how-it-works__step-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.how-it-works__step-number {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #fff;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.how-it-works__step-line {
+    width: 2px;
+    flex: 1;
+    background: linear-gradient(to bottom, rgba(0, 212, 255, 0.3), rgba(139, 92, 246, 0.3));
+    margin: 4px 0;
+}
+
+.how-it-works__step-content {
+    padding: 28px;
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+.how-it-works__step-icon {
+    color: var(--accent-cyan);
+    margin-bottom: 14px;
+}
+
+.how-it-works__step-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.how-it-works__step-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .how-it-works__step {
+        gap: 16px;
+    }
+
+    .how-it-works__step-content {
+        padding: 20px;
+    }
+}
